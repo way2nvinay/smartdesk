@@ -55,6 +55,12 @@ Requires Python 3.10 or later, an OpenAI API key, and a GitHub token.
 ```bash
 python -m venv .venv
 source .venv/bin/activate          # Windows PowerShell: .venv\Scripts\Activate.ps1
+
+[ if any error try below command
+   Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned
+  .venv\Scripts\Activate.ps1
+]
+
 pip install -r requirements.txt
 pip install -e .
 cp .env.example .env               # then fill in the values
