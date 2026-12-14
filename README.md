@@ -44,7 +44,8 @@ src/smartdesk/
   graph.py              LangGraph agent and its nodes
   app.py                Streamlit chat UI
 tests/                  pytest suite (no API keys needed)
-docs/aws-deployment.md  step-by-step AWS EC2 deployment
+docs/architecture.md    Mermaid diagram lives here and in README
+  prd.md                one-page scope and non-goals
 ```
 
 ## Setup
