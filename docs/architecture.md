@@ -377,14 +377,3 @@ flowchart LR
 | Agent flows | KB answer, offer, confirm, cancel, invalid email, status (none, one, many), out of scope, failures | `test_graph_flows.py` with fake services |
 
 Run with `pytest -q`. The suite makes no network calls. Manual checks on the real OpenAI and GitHub APIs are listed in the README.
-
----
-
-## 12. Known limits and next steps
-
-- No authentication on the UI.
-- Chat memory is lost when the app restarts.
-- Retrieval uses dense search only. Hybrid search with a reranker is a bonus step.
-- No evaluation suite yet (for example, Ragas or DeepEval). This is a bonus step.
-- The threshold is a starting value and must be tuned on real questions.
-- The diagrams are Mermaid text. They were checked against the code by reading, not by rendering. If one does not display, paste it into mermaid.live to see the error.
