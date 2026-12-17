@@ -1,7 +1,7 @@
 # SmartDesk AI: Product Requirements (PRD)
 
 **Version:** 1.0
-**Owner:** Capstone student
+**Owner:** Vinay
 **Status:** Scoped for the capstone submission
 
 ---
