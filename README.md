@@ -76,7 +76,7 @@ Open http://localhost:8501.
 |---|---|---|
 | `OPENAI_API_KEY` | yes | Embeddings and the chat model |
 | `GITHUB_TOKEN` | yes | Fine-grained token with Issues read and write on the tickets repo |
-| `GITHUB_REPO` | yes | Tickets repo, for example `your-username/smartdesk-tickets` |
+| `GITHUB_REPO` | yes | Tickets repo, for example `your-username/smartdesk` |
 | `DATA_DIR` | no (default `data`) | Folder for the Chroma index and the SQLite ticket map |
 | `KB_DIR` | no (default `kb`) | Folder with knowledge-base files |
 | `EMBED_MODEL` | no (default `text-embedding-3-small`) | Embedding model |
@@ -142,12 +142,7 @@ Run these steps in order after the offline tests pass.
 
 Chosen threshold: `____` (default `0.35`). Reason: `____`.
 
-7. **Record results** in this README: the threshold, the table, and an annotated screenshot for each flow. Save the screenshots in `docs/screenshots/` and link them here. Take them in this order:
-   - *RAG answer:* after the password answer appears in full, with the source file name visible.
-   - *Ticket creation:* three shots: the ticket offer, the confirmation summary with "Shall I go ahead? (yes / no)", and the "Done! Ticket #…" reply. Add a fourth shot of the new issue in the `smartdesk-tickets` repo.
-   - *Ticket status:* the status reply after you give the same email, ideally in a new chat tab.
-   Add a one-line caption to each image saying what it proves.
-8. **Run with Docker** (optional): see the Docker section above.
+7. **Run with Docker** (optional): see the Docker section above.
 
 ## Docker
 
@@ -157,10 +152,6 @@ docker run --rm -p 8501:8501 --env-file .env -v "$PWD/data:/data" smartdesk:late
 ```
 
 The container rebuilds the index at start-up, then serves the UI on port 8501.
-
-## Deployment
-
-See [docs/aws-deployment.md](docs/aws-deployment.md) for a step-by-step AWS EC2 deployment.
 
 ## Limitations
 
