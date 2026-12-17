@@ -10,7 +10,7 @@ from langchain_text_splitters import MarkdownHeaderTextSplitter, RecursiveCharac
 
 from smartdesk.config import CHROMA_DIR, EMBED_MODEL, KB_DIR
 
-COLLECTION = "kb"
+COLLECTION = "smartdesk_kb"  # Chroma needs 3 to 512 characters, letters, digits, dots, dashes or underscores
 
 
 def load_chunks(kb_dir: str = KB_DIR):
